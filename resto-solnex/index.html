@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Resto Solnex brings restaurant orders, tables, kitchen activity, inventory, purchasing, people, and performance into one clear operating workspace.">
-  <meta name="theme-color" content="#0b0c0a">
-  <title>Resto Solnex | Restaurant Management System</title>
+  <meta name="description" content="Run restaurant orders, tables, kitchen tickets, inventory, purchasing, staff and reports in one clear Resto Solnex workspace.">
+  <meta name="theme-color" content="#11120f">
+  <title>Resto Solnex | Restaurant Management Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="resto.css">
 </head>
 <body>
@@ -14,208 +17,336 @@
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="Resto Solnex home">
         <span class="brand-mark" aria-hidden="true">R</span>
-        <span class="brand-copy"><strong>Resto Solnex</strong><small>Restaurant Management System</small></span>
+        <span class="brand-copy"><strong>Resto Solnex</strong><small>Restaurant Management</small></span>
       </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="#service">Service</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" id="siteNav" aria-label="Main navigation">
+        <a href="#service">Features</a>
         <a href="#operations">Operations</a>
-        <a href="#insight">Owner's view</a>
-        <a class="nav-cta" href="../index.html#contact">Talk to our team <span aria-hidden="true">↗</span></a>
+        <a href="#insight">Reports</a>
+        <a class="nav-cta" href="../index.html#contact">Book a Free Demo <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero shell" id="top">
-      <div class="hero-topline">
-        <p class="eyebrow">The control room for your restaurant</p>
-        <a class="back-link" href="../index.html">Estoniz <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="hero-copy">
-        <h1>Service,<br>simplified.<br><em>Business, in focus.</em></h1>
-        <p class="hero-intro">A considered restaurant operations system that brings orders, tables, kitchen activity, inventory, people, and performance into one clear working experience.</p>
-      </div>
-      <ul class="capability-ribbon" aria-label="Key capabilities">
-        <li>Point of sale</li><li>Tables &amp; reservations</li><li>Kitchen display</li><li>Inventory control</li>
-      </ul>
-      <div class="flow-panel">
-        <div class="flow-heading">
-          <div><p class="eyebrow">One connected service flow</p><p>From the first guest interaction to the owner's next decision.</p></div>
-          <span class="flow-caption">A clearer shift, from start to finish</span>
+    <section class="hero" id="top">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>Restaurant management, clearly connected</p>
+          <h1>Run Your Restaurant.<br><em>From Orders to Reports.</em></h1>
+          <p class="hero-intro">Manage billing, tables, kitchen orders, stock, staff and daily performance in one desktop workspace. Give your team a clearer view of service and owners a better view of the business.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="../index.html#contact">Book a Free Demo <span aria-hidden="true">↗</span></a>
+            <a class="button button-whatsapp" href="https://wa.me/917758939655?text=Hello%20Resto%20Solnex%2C%20I%27d%20like%20to%20book%20a%20demo." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.6Z"></path><path d="M9 8.5c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.6.7c-.2.2-.2.4 0 .6.4.7 1.1 1.4 1.8 1.8.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.3.4.5 0 .4-.2 1.1-.7 1.5-.5.5-1.3.7-2 .5-1.1-.2-2.5-.9-3.8-2.1-1-.9-1.8-2.1-2-3.2-.2-.9.2-1.7.6-2.3Z"></path></svg>
+              WhatsApp us
+            </a>
+          </div>
+          <p class="hero-note">For a demo or product enquiry, speak directly with our team.</p>
         </div>
-        <ol class="service-flow">
-          <li><span>01</span><strong>Guest</strong></li>
-          <li><span>02</span><strong>Table</strong></li>
-          <li><span>03</span><strong>Order</strong></li>
-          <li><span>04</span><strong>Kitchen</strong></li>
-          <li><span>05</span><strong>Bill</strong></li>
-          <li><span>06</span><strong>Insight</strong></li>
-        </ol>
-        <p class="flow-note">Designed for owners, managers, and teams who want a calmer service floor, tighter coordination, and a clearer view of the business.</p>
-      </div>
-      <div class="hero-signoff">
-        <p>A better-run restaurant starts with a better-connected operation.</p>
-        <span>A focused desktop workspace. Role-based access. Clear day-to-day control.</span>
+
+        <div class="hero-visual">
+          <div class="preview-caption"><span>RESTO SOLNEX</span><span>ILLUSTRATIVE SCREEN PREVIEW</span></div>
+          <div class="dashboard-window" aria-label="Illustrative Resto Solnex restaurant dashboard preview">
+            <div class="app-bar">
+              <div class="app-brand"><span class="mini-mark">R</span><span>Resto Solnex</span></div>
+              <span class="app-location">Restaurant workspace</span>
+              <span class="user-initials">RS</span>
+            </div>
+            <div class="dashboard-content">
+              <div class="dashboard-heading">
+                <div><p class="ui-kicker">TODAY</p><h2>Service overview</h2></div>
+                <span class="date-label">Daily activity</span>
+              </div>
+              <div class="metric-row">
+                <div><span>Sales</span><strong>₹—</strong><small>Today's revenue</small></div>
+                <div><span>Orders</span><strong>—</strong><small>Order count</small></div>
+                <div><span>Tables</span><strong>—</strong><small>Floor occupancy</small></div>
+              </div>
+              <div class="dashboard-panels">
+                <div class="ui-panel floor-panel">
+                  <div class="ui-panel-title"><strong>Floor status</strong><span>Table view</span></div>
+                  <div class="table-status"><span class="status-dot available"></span><span>Available</span><b>View tables</b></div>
+                  <div class="table-status"><span class="status-dot occupied"></span><span>Occupied</span><b>Open orders</b></div>
+                  <div class="table-status"><span class="status-dot reserved"></span><span>Reserved</span><b>Upcoming</b></div>
+                </div>
+                <div class="ui-panel kitchen-panel">
+                  <div class="ui-panel-title"><strong>Kitchen tickets</strong><span>By status</span></div>
+                  <div class="ticket-row"><span class="ticket-mark"></span><span>New</span><b>—</b></div>
+                  <div class="ticket-row"><span class="ticket-mark preparing"></span><span>Preparing</span><b>—</b></div>
+                  <div class="ticket-row"><span class="ticket-mark ready"></span><span>Ready</span><b>—</b></div>
+                </div>
+              </div>
+              <p class="preview-disclaimer">Illustrative interface. Dashboard values depend on restaurant activity.</p>
+            </div>
+          </div>
+          <div class="visual-caption"><span>One desktop workspace</span><span>Orders · Floor · Kitchen · Reports</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="content-section shell" id="service">
-      <header class="section-intro">
-        <p class="eyebrow">01 / The front of house</p>
-        <h2>Make every service feel more considered.</h2>
-        <p>Give your team a shared view of the floor. Give guests a smoother way to browse, order, and enjoy their visit.</p>
-      </header>
-      <div class="service-grid">
-        <article class="feature-card qr-card">
-          <div class="qr-copy">
-            <p class="card-kicker">QR menu &amp; scan-to-order</p>
-            <h3>A menu that meets the guest at the table.</h3>
-            <p>Guests scan a table QR code, browse the menu on their phone, choose items, and send an order without waiting for a printed menu or a staff member to take every detail.</p>
-            <p class="muted">Your team stays in control of the service flow while guests get a direct, convenient ordering experience.</p>
-          </div>
-          <div class="order-journey" aria-label="Guest ordering flow">
-            <p class="journey-title">At the table</p>
-            <ol>
-              <li><span>01</span>Scan the table code</li>
-              <li><span>02</span>Browse the menu</li>
-              <li><span>03</span>Send the order</li>
-            </ol>
-          </div>
-        </article>
-        <article class="feature-card">
-          <p class="card-kicker">Floor control</p>
-          <h3>Tables that tell the team what is happening.</h3>
-          <p>See each table by section, capacity, and status — available, occupied, reserved, or awaiting cleaning. Open a table and move straight into its order.</p>
-        </article>
-        <article class="feature-card">
-          <p class="card-kicker">Reservations</p>
-          <h3>Arrivals planned, not left to memory.</h3>
-          <p>Record guest details, party size, and arrival time. Review upcoming bookings and mark guests as seated as the service unfolds.</p>
-        </article>
-        <article class="feature-card">
-          <p class="card-kicker">Point of sale</p>
-          <h3>Take the order. Keep the bill accurate.</h3>
-          <p>Build dine-in and takeaway orders from your menu, manage quantities, apply configured taxes and payment methods, and produce clear bills for the guest.</p>
-        </article>
-        <article class="feature-card">
-          <p class="card-kicker">Kitchen display</p>
-          <h3>The kitchen sees what needs attention next.</h3>
-          <p>Orders move into a kitchen ticket workflow. Staff can track new, preparing, ready, and served items, helping the front and back of house stay aligned.</p>
-        </article>
+    <section class="benefit-strip" aria-label="Product overview">
+      <div class="shell benefit-inner">
+        <span>One restaurant workspace</span>
+        <span>Role-based access</span>
+        <span>Stock updated by your team</span>
+        <span>Clear daily reporting</span>
       </div>
-      <p class="setup-note"><strong>QR ordering setup:</strong> Table-specific QR codes connect guests to a mobile menu and ordering journey. The customer-facing ordering interface and its connection to the restaurant deployment must be configured for the outlet.</p>
     </section>
 
-    <section class="content-section section-warm" id="operations">
+    <section class="section section-light" id="service">
       <div class="shell">
-        <header class="section-intro">
-          <p class="eyebrow">02 / Behind the service</p>
-          <h2>Run the operation with discipline.</h2>
-          <p>The best service depends on the work guests do not see: accurate stock records, dependable suppliers, clear responsibilities, and a menu the team can execute.</p>
+        <header class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>01 / Front of house</p>
+          <div>
+            <h2>Keep every part of service in sync.</h2>
+            <p>Take orders, manage the floor and help the kitchen see what needs attention next.</p>
+          </div>
         </header>
-        <div class="operations-grid">
-          <article class="feature-card featured-card">
-            <p class="card-kicker">Inventory / manual control</p>
-            <h3>Your stock figures stay in your hands.</h3>
-            <p>Your team enters received quantities and updates stock through physical counts. Review low-stock and out-of-stock items, expiry dates, and stock variances. Purchase suggestions help plan replenishment.</p>
-            <span class="card-footnote">Staff enter and verify stock quantities.</span>
+
+        <div class="front-grid">
+          <article class="feature feature-pos">
+            <div class="feature-copy">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-2.2-1.7-1.8 1.7-2-1.7-2 1.7-1.8-1.7L6 20.5z"></path><path d="M9 8h6M9 12h6M9 16h3"></path></svg></span>
+              <p class="feature-label">POS &amp; billing</p>
+              <h3>Take orders and prepare clear bills.</h3>
+              <p>Create dine-in or takeaway orders from your menu. Update quantities, apply configured taxes and payment methods, and produce an itemised bill.</p>
+            </div>
+            <div class="pos-preview" aria-label="Illustrative point-of-sale screen">
+              <div class="preview-topline"><span>POINT OF SALE</span><span>DINE-IN / TAKEAWAY</span></div>
+              <div class="pos-content">
+                <div class="pos-items">
+                  <div class="pos-section-title"><strong>Menu items</strong><span>Choose an item</span></div>
+                  <div class="pos-item"><span class="item-square"></span><span>Menu item</span><b>＋</b></div>
+                  <div class="pos-item"><span class="item-square item-square-alt"></span><span>Menu item</span><b>＋</b></div>
+                  <div class="pos-item"><span class="item-square item-square-dark"></span><span>Menu item</span><b>＋</b></div>
+                </div>
+                <div class="order-summary">
+                  <div class="pos-section-title"><strong>Current order</strong><span>Table —</span></div>
+                  <div class="summary-line"><span>Items</span><b>—</b></div>
+                  <div class="summary-line"><span>Tax</span><b>₹—</b></div>
+                  <div class="summary-total"><span>Total</span><strong>₹—</strong></div>
+                  <span class="bill-button">Prepare bill</span>
+                </div>
+              </div>
+              <p class="mockup-note">Illustrative point-of-sale layout</p>
+            </div>
           </article>
-          <article class="feature-card">
-            <p class="card-kicker">Menu &amp; recipes</p>
-            <h3>Keep the menu structured and service-ready.</h3>
-            <p>Organise dishes by category, set prices and taxes, add descriptions and images, define kitchen stations, and maintain recipe and ingredient references. Your team works from a consistent menu.</p>
+
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h16v10H4zM7 8V5h10v3M8 18v2m8-2v2M8 12h3m2 0h3"></path></svg></span>
+            <p class="feature-label">Table management</p>
+            <h3>Know the status of every table.</h3>
+            <p>Organise tables by section and capacity. See which are available, occupied, reserved or waiting to be cleaned, then open a table's order.</p>
+            <div class="table-preview" aria-label="Illustrative table status preview">
+              <div class="table-preview-head"><span>SECTION A</span><span>FLOOR STATUS</span></div>
+              <div class="table-preview-grid">
+                <span class="table-tile"><i class="status-dot available"></i>Available</span>
+                <span class="table-tile"><i class="status-dot occupied"></i>Occupied</span>
+                <span class="table-tile"><i class="status-dot reserved"></i>Reserved</span>
+                <span class="table-tile"><i class="status-dot cleaning"></i>Cleaning</span>
+              </div>
+            </div>
           </article>
-          <article class="feature-card">
-            <p class="card-kicker">Purchasing &amp; suppliers</p>
-            <h3>Bring buying and receiving into one routine.</h3>
-            <p>Create purchase orders, assign suppliers, and record deliveries when they arrive. Keep supplier details close to the purchasing workflow instead of relying on scattered messages and notebooks.</p>
+
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1"></rect><path d="M9 7h6m-6 4h6m-6 4h4m-1 3h0"></path></svg></span>
+            <p class="feature-label">QR menu</p>
+            <h3>Let guests browse and order at the table.</h3>
+            <p>Table-specific QR codes can connect guests to a mobile menu and ordering journey. The customer-facing menu and connection to the restaurant setup need to be configured for each outlet.</p>
+            <div class="mini-steps"><span>Scan table code</span><b>→</b><span>Browse menu</span><b>→</b><span>Send order</span></div>
           </article>
-          <article class="feature-card">
-            <p class="card-kicker">Staff &amp; role access</p>
-            <h3>Give every role the right workspace.</h3>
-            <p>Set up owners, managers, cashiers, waiters, kitchen staff, and inventory managers with role-based access. Each team member sees the tools relevant to their responsibilities.</p>
+
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 0 1 16 0M3 16h18v3H3zM8 14l1.5-3m4.5 3 1.5-3"></path></svg></span>
+            <p class="feature-label">Kitchen display</p>
+            <h3>Give the kitchen a clear ticket queue.</h3>
+            <p>Kitchen staff can move orders through new, preparing, ready and served. The front and back of house share a clearer view of order progress.</p>
+            <div class="kitchen-preview" aria-label="Illustrative kitchen ticket statuses">
+              <div><span class="queue-line"></span><strong>New</strong><small>Incoming orders</small></div>
+              <div><span class="queue-line queue-preparing"></span><strong>Preparing</strong><small>In the kitchen</small></div>
+              <div><span class="queue-line queue-ready"></span><strong>Ready</strong><small>Ready to serve</small></div>
+            </div>
+          </article>
+
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15"></rect><path d="M8 3v4m8-4v4M4 9h16m-12 4h3m2 0h3m-8 3h3"></path></svg></span>
+            <p class="feature-label">Reservations</p>
+            <h3>Keep upcoming arrivals organised.</h3>
+            <p>Record guest details, party size and arrival time. Review upcoming bookings and mark guests as seated when they arrive.</p>
           </article>
         </div>
-        <div class="routine-panel">
-          <div class="routine-heading">
-            <p class="eyebrow">A clear, manual stock routine</p>
-            <p>Keep the numbers grounded in what your team actually receives and counts.</p>
+      </div>
+    </section>
+
+    <section class="section section-charcoal" id="operations">
+      <div class="shell">
+        <header class="section-heading section-heading-dark">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>02 / Restaurant operations</p>
+          <div>
+            <h2>Stay on top of the work behind service.</h2>
+            <p>Keep stock, suppliers, menu details and team responsibilities in one organised routine.</p>
           </div>
-          <ol class="routine-steps">
-            <li><span>01</span><div><strong>Receive</strong><p>Enter delivered quantities.</p></div></li>
-            <li><span>02</span><div><strong>Count</strong><p>Record the physical count.</p></div></li>
-            <li><span>03</span><div><strong>Review</strong><p>Check low stock and expiry.</p></div></li>
-            <li><span>04</span><div><strong>Replenish</strong><p>Raise a purchase order.</p></div></li>
+        </header>
+
+        <div class="operations-grid">
+          <article class="operation-card">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 8 8-4 8 4v9l-8 4-8-4z"></path><path d="m4 8 8 4 8-4m-8 4v9M8 6l8 4"></path></svg></span>
+            <p class="feature-label">Inventory</p>
+            <h3>Keep stock records grounded in real counts.</h3>
+            <p>Staff enter received quantities and update stock through physical counts. Review low or out-of-stock items, expiry dates and variances. Replenishment suggestions help with planning.</p>
+            <div class="manual-note"><strong>Manual updates</strong><span>Stock figures depend on your team's entries and checks.</span></div>
+          </article>
+          <article class="operation-card">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5c2.8-1.2 5.4-.9 8 1v14c-2.6-1.9-5.2-2.2-8-1zM20 5.5c-2.8-1.2-5.4-.9-8 1v14c2.6-1.9 5.2-2.2 8-1z"></path><path d="M7 9h2m-2 3h2m6-3h2m-2 3h2"></path></svg></span>
+            <p class="feature-label">Menu &amp; recipes</p>
+            <h3>Maintain a menu your team can use.</h3>
+            <p>Group dishes by category, set prices and taxes, add descriptions and images, assign kitchen stations, and keep recipe and ingredient references together.</p>
+          </article>
+          <article class="operation-card">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5zM15 4v5h4M8 13h8m-8 3h6"></path></svg></span>
+            <p class="feature-label">Purchasing</p>
+            <h3>Record supplier orders and deliveries.</h3>
+            <p>Create purchase orders, assign suppliers and record deliveries when they arrive. Keep supplier contact details close to the buying workflow.</p>
+          </article>
+          <article class="operation-card">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5A5.5 5.5 0 0 1 9 13h1a5.5 5.5 0 0 1 5.5 5.5V20zM16 5.5a3 3 0 0 1 0 5.8m2 2a4.5 4.5 0 0 1 2.5 4V20"></path></svg></span>
+            <p class="feature-label">Staff management</p>
+            <h3>Give each role the right access.</h3>
+            <p>Set access for owners, managers, cashiers, waiters, kitchen staff and inventory managers so team members can focus on the tools for their work.</p>
+          </article>
+        </div>
+
+        <div class="stock-routine">
+          <div><p class="feature-label">A practical stock routine</p><p>Receive, count, review, then replenish — with your team checking the figures at each step.</p></div>
+          <ol>
+            <li><span>01</span>Receive stock</li>
+            <li><span>02</span>Count items</li>
+            <li><span>03</span>Review levels</li>
+            <li><span>04</span>Plan purchasing</li>
           </ol>
         </div>
-        <div class="support-strip">
-          <p class="card-kicker">The details that keep service moving</p>
-          <div class="support-grid">
-            <div><strong>Expenses</strong><span>Record operating costs</span></div>
-            <div><strong>Customers</strong><span>Keep guest records and visit history</span></div>
-            <div><strong>Loyalty</strong><span>Recognise repeat guests</span></div>
-            <div><strong>Audit log</strong><span>Review recorded activity</span></div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="insight">
+      <div class="shell">
+        <header class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>03 / Owner's view</p>
+          <div>
+            <h2>Understand the day's activity at a glance.</h2>
+            <p>Review sales, orders, table occupancy and operating details in one place. Figures shown in the preview are placeholders, not business results.</p>
+          </div>
+        </header>
+
+        <div class="owner-layout">
+          <div class="owner-copy">
+            <article class="owner-feature">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h17M8 16v-4m4 4V8m4 8v-6m4 6V6"></path></svg></span>
+              <p class="feature-label">Reports</p>
+              <h3>See more than a daily total.</h3>
+              <p>Review sales over time, top-selling items, revenue by category and payment method to understand what is moving and what may need attention.</p>
+            </article>
+            <article class="owner-feature">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.7-7 10-7 10z"></path><path d="M8.5 12h2l1-2 1.5 4 1-2h1.5"></path></svg></span>
+              <p class="feature-label">Customer loyalty</p>
+              <h3>Recognise repeat guests.</h3>
+              <p>Keep customer records and visit history, understand total spend and support a loyalty programme for returning customers.</p>
+            </article>
+            <article class="owner-feature">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8m-8 4h8m-8 4h4"></path><circle cx="17" cy="17" r="2"></circle></svg></span>
+              <p class="feature-label">Expenses</p>
+              <h3>Keep operating costs recorded.</h3>
+              <p>Log expenses by category and amount. Use the activity log to review recorded actions, including who carried them out and when.</p>
+            </article>
+          </div>
+          <div class="reports-preview" aria-label="Illustrative restaurant report preview">
+            <div class="report-header"><div><p class="ui-kicker">REPORTS</p><h3>Business overview</h3></div><span>Illustrative view</span></div>
+            <div class="report-tabs"><span class="selected">Sales summary</span><span>Top items</span><span>Payments</span></div>
+            <div class="report-summary">
+              <div><span>Sales</span><strong>₹—</strong><small>Selected period</small></div>
+              <div><span>Orders</span><strong>—</strong><small>Order count</small></div>
+              <div><span>Top items</span><strong>—</strong><small>Item ranking</small></div>
+            </div>
+            <div class="report-chart">
+              <div class="chart-heading"><strong>Sales over time</strong><span>Values appear in your reports</span></div>
+              <div class="chart-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <svg viewBox="0 0 520 126" role="img" aria-label="Empty illustrative sales chart with no sample data">
+                <path d="M0 104H520M0 72H520M0 40H520M0 8H520"></path>
+                <text x="260" y="61" text-anchor="middle">Sales data appears for the selected period</text>
+              </svg>
+              <div class="chart-labels"><span>Period start</span><span>Period end</span></div>
+            </div>
+            <p class="mockup-note">Illustrative report layout. No sample performance figures shown.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="content-section shell" id="insight">
-      <header class="section-intro">
-        <p class="eyebrow">03 / The owner's view</p>
-        <h2>Know the story behind the numbers.</h2>
-        <p>Resto Solnex turns daily activity into a clearer picture of how the restaurant is performing — so decisions are based on what is happening, not guesswork.</p>
-      </header>
-      <article class="dashboard-card">
-        <p class="card-kicker">Owner dashboard</p>
-        <h3>A live operational snapshot, without the daily data chase.</h3>
-        <p>Today's sales, order count, estimated profit, and table occupancy sit together. Attention items and a daily summary point to what deserves a closer look.</p>
-        <div class="metric-grid">
-          <div><span>Today's sales</span><strong>Revenue at a glance</strong></div>
-          <div><span>Orders</span><strong>Service volume</strong></div>
-          <div><span>Est. profit</span><strong>A working estimate</strong></div>
-          <div><span>Tables</span><strong>Floor occupancy</strong></div>
+    <section class="demo-section" id="demo">
+      <div class="shell demo-layout">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-rule"></span>See it in context</p>
+          <h2>Make your next shift easier to manage.</h2>
+          <p>Book a free Resto Solnex demo to talk through your service flow, restaurant setup and the tools your team needs.</p>
         </div>
-      </article>
-      <div class="insight-grid">
-        <article class="feature-card">
-          <p class="card-kicker">Reports &amp; trends</p>
-          <h3>See patterns, not just totals.</h3>
-          <p>Review sales over time, top-selling items, revenue by category, and payment method. See what is moving, what is slowing, and where attention may be useful.</p>
-        </article>
-        <article class="feature-card">
-          <p class="card-kicker">Customers &amp; loyalty</p>
-          <h3>Give good guests a reason to return.</h3>
-          <p>Keep customer records and visit history, understand total spend, and support a loyalty programme that recognises repeat business.</p>
-        </article>
-        <article class="feature-card">
-          <p class="card-kicker">Expenses &amp; audit</p>
-          <h3>Keep a clearer operating record.</h3>
-          <p>Log expenses by category and amount. Use the audit log to review recorded activity, including who carried out an action and when.</p>
-        </article>
-      </div>
-      <div class="why-panel">
-        <p class="card-kicker">Why Resto Solnex</p>
-        <h3>One operation. One clearer view.</h3>
-        <p>Instead of switching between disconnected tools and manual records, your team can work through a joined-up restaurant workflow: take orders, coordinate the kitchen, manage tables, record stock, organise purchasing, and review performance from one desktop workspace.</p>
-        <p class="muted">Built for practical control. Role-based access. A focused desktop experience. A connected operating picture for the people running the restaurant.</p>
-      </div>
-      <div class="closing">
-        <p>Make every shift more organised.<br>Make every decision more informed.</p>
-        <a class="button button-gold" href="../index.html#contact">Talk with Estoniz <span aria-hidden="true">↗</span></a>
+        <div class="demo-actions">
+          <a class="button button-gold" href="../index.html#contact">Book a Free Demo <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="https://wa.me/917758939655?text=Hello%20Resto%20Solnex%2C%20I%27d%20like%20to%20book%20a%20demo." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.6Z"></path><path d="M9 8.5c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.6.7c-.2.2-.2.4 0 .6.4.7 1.1 1.4 1.8 1.8.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.3.4.5 0 .4-.2 1.1-.7 1.5-.5.5-1.3.7-2 .5-1.1-.2-2.5-.9-3.8-2.1-1-.9-1.8-2.1-2-3.2-.2-.9.2-1.7.6-2.3Z"></path></svg>
+            WhatsApp us
+          </a>
+          <span>WhatsApp: +91 77589 39655</span>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-main">
-      <a class="brand" href="#top" aria-label="Resto Solnex home">
+      <a class="brand footer-brand" href="#top" aria-label="Resto Solnex home">
         <span class="brand-mark" aria-hidden="true">R</span>
         <span class="brand-copy"><strong>Resto Solnex</strong><small>Restaurant Management System</small></span>
       </a>
-      <nav aria-label="Footer navigation"><a href="../index.html">Estoniz</a><a href="#service">Service</a><a href="#operations">Operations</a><a href="#insight">Owner's view</a></nav>
+      <p>Restaurant service, clearly connected.</p>
+      <nav aria-label="Footer navigation">
+        <a href="#service">Features</a><a href="#operations">Operations</a><a href="#insight">Reports</a>
+        <a href="../index.html">Estoniz</a>
+      </nav>
+      <a class="footer-contact" href="https://wa.me/917758939655" target="_blank" rel="noopener noreferrer">WhatsApp +91 77589 39655 <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="shell footer-bottom"><span>Restaurant management, with clarity.</span><span>Resto Solnex · A product by Estoniz</span></div>
+    <div class="shell footer-bottom"><span>© 2026 Resto Solnex</span><span>Restaurant management software by Estoniz</span></div>
   </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const siteNav = document.getElementById('siteNav');
+
+    navToggle.addEventListener('click', () => {
+      const open = navToggle.getAttribute('aria-expanded') !== 'true';
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      siteNav.classList.toggle('is-open', open);
+    });
+
+    siteNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        siteNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Open navigation');
+      });
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        siteNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Open navigation');
+      }
+    });
+  </script>
 </body>
 </html>
